@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Campus Dashboard</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>KL University</h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#events">Events</a>
+            <a href="#clubs">Clubs</a>
+            <a href="#services">Services</a>
+        </nav>
+
+        <button onclick="changeTheme()" id="themeButton">
+            Dark Mode
+        </button>
+    </header>
+
+    <div class="container">
+
+        <h1>Smart Campus Dashboard</h1>
+        <p>Welcome to your campus information portal.</p>
+
+        <div class="dashboard">
+
+            <div class="card" id="events">
+                <h2>Campus Events</h2>
+                <p>Explore upcoming university events, workshops and technical fests.</p>
+                <p><b>Upcoming:</b> Technical Fest 2026</p>
+            </div>
+
+            <div class="card" id="clubs">
+                <h2>Student Clubs</h2>
+                <p>Join different student clubs and participate in extracurricular activities.</p>
+                <p><b>Available:</b> Coding, Robotics and Cultural Clubs</p>
+            </div>
+
+            <div class="card">
+                <h2>Announcements</h2>
+                <p class="important">
+                    Important: Semester examination registration is open.
+                </p>
+                <p>Check the latest university announcements.</p>
+            </div>
+
+            <div class="card" id="services">
+                <h2>Campus Services</h2>
+                <p>Access library, hostel, transport and other campus facilities.</p>
+                <p><b>Services:</b> Library and Student Support</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
